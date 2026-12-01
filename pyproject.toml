@@ -2,7 +2,8 @@
 name = "learn-climada"
 version = "0.1.0"
 description = "Learning material for applied climate risk assessment with CLIMADA"
-license = "CC-BY-4.0 AND GPL-3.0-or-later"
+license = "CC-BY-4.0 AND MIT"
+license-files = ["LICEN[CS]E*"]
 readme = "README.md"
 requires-python = ">=3.12"
 dependencies = [
