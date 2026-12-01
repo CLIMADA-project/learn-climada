@@ -32,7 +32,7 @@ jobs:
           uv sync
       -
         name: Build HTML Assets
-        run: uv run -- jupyter book build --html
+        run: uv run -- jupyter book build --execute --html
         env:
           BASE_URL: /${{ github.event.repository.name }}/pr-preview/pr-${{ github.event.number }}/
       -
