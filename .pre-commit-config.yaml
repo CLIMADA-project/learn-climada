@@ -15,7 +15,8 @@ repos:
     hooks:
       - id: uv-lock
       - id: uv-export
-        args: ["--no-hashes", "--frozen"]
+        # TODO: Remove --no-hashes when pip-installable CLIMADA is released
+        args: ["--no-hashes", "--frozen", "--quiet"]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
     # Ruff version.
