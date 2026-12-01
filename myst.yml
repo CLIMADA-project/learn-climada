@@ -9,7 +9,7 @@ project:
   github: https://github.com/CLIMADA-project/learn-climada
   license:
     content: CC-BY-4.0
-    code: GPL-3.0-or-later
+    code: MIT
 
   # Table of Contents
   toc:
