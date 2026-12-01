@@ -18,6 +18,7 @@ project:
       children:
         - file: content/2_cra_intro.md
         - file: content/2_cra_tutorial.ipynb
+    - file: content/3_exercise.ipynb
 
   # In-page execution
   jupyter:
