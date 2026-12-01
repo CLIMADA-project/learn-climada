@@ -22,8 +22,14 @@ project:
 
   # In-page execution
   jupyter:
+    # mybinder.org
     binder:
       ref: in-page-execution
+
+    # NOTE: Has no effect if 'binder' is set above :(
+    server:
+      url: http://localhost:8888/
+      token: abc
 
 site:
   template: book-theme
